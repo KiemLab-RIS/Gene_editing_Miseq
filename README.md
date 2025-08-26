@@ -1,5 +1,5 @@
-# CD33_Base_editing_Miseq
-Scripts to analyze CD33 base edited Miseq sequencing data.
+# Gene_editing_Miseq
+Scripts to analyze gene edited (CRISPR/base edited) Miseq sequencing data.
 
 There are 3 python scripts to analyze the raw fastq data by merging the paired end reads and aligning it against the reference amplicon to get the frequencies of the edited reads and wild-type reads.
 
